@@ -1,4 +1,3 @@
-import { Link } from 'react-router-dom'
 import MenuCard from '../components/MenuCard'
 
 function Home() {
@@ -8,7 +7,7 @@ function Home() {
       name: 'Grilled Chicken',
       category: 'Main course',
       description: 'Grilled chicken served with rice and seasonal vegetables.',
-      price: 16.5,
+      price: '16.50',
       dietary_label: 'Contains meat',
     },
     {
@@ -16,7 +15,7 @@ function Home() {
       name: 'Garden Salad',
       category: 'Starter',
       description: 'Fresh greens, tomatoes and cucumber with lemon dressing.',
-      price: 8.5,
+      price: '8.50',
       dietary_label: 'Vegan',
     },
     {
@@ -24,50 +23,23 @@ function Home() {
       name: 'Chocolate Cake',
       category: 'Dessert',
       description: 'Chocolate cake served with a scoop of vanilla ice cream.',
-      price: 6.5,
+      price: '6.50',
       dietary_label: 'Vegetarian',
     },
   ]
 
   return (
-    <>
-      <section className="bg-dark text-white py-5">
-        <div className="container py-md-4">
-          <p className="text-uppercase text-white-50">Welcome to TableHouse</p>
-          <h1 className="display-4 fw-bold">Good food brings us together.</h1>
-          <p className="lead mt-3 mb-4">Enjoy freshly prepared dishes and a warm welcome at our table.</p>
-          <div className="d-flex flex-wrap gap-3">
-            <a className="btn btn-success btn-lg" href="#dishes">Explore our dishes</a>
-            <Link className="btn btn-outline-light btn-lg" to="/login">Guest login</Link>
-          </div>
-        </div>
-      </section>
-
-      <section className="container py-5" aria-label="Restaurant information">
-        <div className="row g-4">
-          <div className="col-md-4">
-            <h2 className="h5">Made with care</h2>
-            <p className="text-secondary mb-0">Simple recipes, fresh ingredients and something for everyone.</p>
-          </div>
-          <div className="col-md-4">
-            <h2 className="h5">Opening hours</h2>
-            <p className="text-secondary mb-0">Monday – Sunday<br />12:00 – 22:00</p>
-          </div>
-          <div className="col-md-4">
-            <h2 className="h5">Find us</h2>
-            <p className="text-secondary mb-0">12 Garden Street, City Centre<br />TableHouse Restaurant</p>
-          </div>
-        </div>
-      </section>
-
-      <section className="container pb-4" id="dishes">
-        <h2 className="fw-bold">A taste of our menu</h2>
-        <p className="text-secondary mb-4">A few favourites from our kitchen.</p>
-        <div className="row g-4">
-          {dishes.map((dish) => <MenuCard key={dish.id} dish={dish} />)}
-        </div>
-      </section>
-    </>
+    <div className="container py-5">
+      <h1>Welcome to TableHouse</h1>
+      <p>Enjoy freshly prepared meals in the city centre.</p>
+      <p>Open daily from 12:00 to 22:00 at 12 Garden Street.</p>
+      <h2 className="mt-5 mb-3">Our dishes</h2>
+      <div className="row g-3">
+        {dishes.map((dish) => (
+          <MenuCard key={dish.id} dish={dish} />
+        ))}
+      </div>
+    </div>
   )
 }
 
