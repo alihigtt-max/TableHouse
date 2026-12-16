@@ -4,6 +4,7 @@ function Home() {
   const dishes = [
     {
       id: 1,
+      image: '/chicken.jpg',
       name: 'Grilled Chicken',
       category: 'Main course',
       description: 'Grilled chicken served with rice and seasonal vegetables.',
@@ -12,6 +13,7 @@ function Home() {
     },
     {
       id: 2,
+      image: '/salad.jpg',
       name: 'Garden Salad',
       category: 'Starter',
       description: 'Fresh greens, tomatoes and cucumber with lemon dressing.',
@@ -20,6 +22,7 @@ function Home() {
     },
     {
       id: 3,
+      image: '/cake.jpg',
       name: 'Chocolate Cake',
       category: 'Dessert',
       description: 'Chocolate cake served with a scoop of vanilla ice cream.',
@@ -29,16 +32,23 @@ function Home() {
   ]
 
   return (
-    <div className="container py-5">
-      <h1>Welcome to TableHouse</h1>
-      <p>Enjoy freshly prepared meals in the city centre.</p>
-      <p>Open daily from 12:00 to 22:00 at 12 Garden Street.</p>
-      <h2 className="mt-5 mb-3">Our dishes</h2>
-      <div className="row g-3">
-        {dishes.map((dish) => (
-          <MenuCard key={dish.id} dish={dish} />
-        ))}
-      </div>
+    <div>
+      <section className="hero">
+        <div className="container">
+          <h1>Welcome to<br />TableHouse</h1>
+          <p>Freshly prepared dishes in the heart of the city.</p>
+          <div className="details">Daily 12:00 – 22:00 <span>•</span> 12 Garden Street</div>
+        </div>
+      </section>
+
+      <section className="container py-5">
+        <h2 className="mb-4">Our dishes</h2>
+        <div className="row g-4">
+          {dishes.map((dish) => (
+            <MenuCard key={dish.id} dish={dish} />
+          ))}
+        </div>
+      </section>
     </div>
   )
 }

@@ -1,6 +1,6 @@
 function Footer() {
   return (
-    <footer className="bg-dark text-white text-center py-3">
+    <footer className="text-center py-4">
       TableHouse Restaurant
     </footer>
   )

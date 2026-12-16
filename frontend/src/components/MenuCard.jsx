@@ -1,13 +1,16 @@
 function MenuCard(props) {
   return (
     <div className="col-md-4">
-      <div className="card h-100">
-        <div className="card-body">
-          <h3 className="h5">{props.dish.name}</h3>
-          <p className="text-success">{props.dish.category}</p>
+      <div className="dish h-100">
+        <img src={props.dish.image} alt={props.dish.name} />
+        <div className="p-3">
+          <p className="category">{props.dish.category}</p>
+          <div className="d-flex justify-content-between gap-2">
+            <h3>{props.dish.name}</h3>
+            <strong>€{props.dish.price}</strong>
+          </div>
           <p>{props.dish.description}</p>
-          <p className="text-secondary">{props.dish.dietary_label}</p>
-          <strong>€{props.dish.price}</strong>
+          <small>{props.dish.dietary_label}</small>
         </div>
       </div>
     </div>

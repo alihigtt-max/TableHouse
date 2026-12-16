@@ -9,7 +9,7 @@ import './App.css'
 function App() {
   return (
     <BrowserRouter>
-      <div className="d-flex flex-column min-vh-100 bg-light">
+      <div className="d-flex flex-column min-vh-100">
         <NavBar />
         <main className="flex-grow-1">
           <Routes>

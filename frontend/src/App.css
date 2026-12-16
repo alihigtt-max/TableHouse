@@ -1,0 +1,105 @@
+body {
+  background: #fcfaf5;
+  color: #203b31;
+}
+
+h1, h2, h3, nav strong, footer {
+  font-family: Georgia, serif;
+}
+
+nav strong {
+  font-size: 1.7rem;
+  letter-spacing: -1px;
+}
+
+nav a {
+  color: #203b31;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+nav a:hover, nav a:focus {
+  color: #994521;
+  text-decoration: underline;
+}
+
+.hero {
+  background: linear-gradient(90deg, rgba(10,26,20,.93), rgba(10,22,18,.58) 45%, transparent 90%),
+              url('/dining.jpg') center 58% / cover;
+  color: #fffaf0;
+  padding: 5rem 0;
+}
+
+.hero h1 {
+  font-size: clamp(3.2rem, 6vw, 5.7rem);
+  line-height: 1;
+  letter-spacing: -2px;
+}
+
+.hero p {
+  font-size: 1.15rem;
+  margin: 1.4rem 0 2rem;
+}
+
+.details {
+  font-size: .95rem;
+  font-weight: 500;
+}
+
+.details span {
+  color: #efbe81;
+  margin: 0 .45rem;
+}
+
+h2 {
+  font-size: 2.5rem;
+}
+
+.dish {
+  background: white;
+  border: 1px solid #e8e3d9;
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.dish img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+}
+
+.dish h3 {
+  font-size: 1.5rem;
+}
+
+.dish p {
+  color: #52605a;
+}
+
+.dish .category {
+  font-size: .875rem;
+  color: #994521;
+  font-weight: 600;
+  margin-bottom: .5rem;
+}
+
+footer {
+  background: #203b31;
+  color: #fffaf0;
+  font-size: 1.2rem;
+}
+
+@media (max-width: 767px) {
+  .hero {
+    background-image: linear-gradient(90deg, rgba(10,26,20,.91), rgba(10,22,18,.50)), url('/dining.jpg');
+    padding: 3.5rem 0;
+  }
+
+  .hero p {
+    max-width: 20rem;
+  }
+
+  nav strong {
+    font-size: 1.4rem;
+  }
+}
