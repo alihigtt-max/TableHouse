@@ -3,7 +3,7 @@ body {
   color: #203b31;
 }
 
-h1, h2, h3, nav strong, footer {
+h1, h2, h3, nav strong {
   font-family: Georgia, serif;
 }
 
@@ -83,10 +83,48 @@ h2 {
   margin-bottom: .5rem;
 }
 
-footer {
-  background: #203b31;
+.site-footer {
+  background: #19372e;
+  color: #e2e8de;
+  padding: 3rem 0 1.25rem;
+}
+
+.site-footer h2 {
+  color: #efc691;
+  font: 600 .875rem system-ui, sans-serif;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+}
+
+.site-footer a {
+  display: block;
+  width: fit-content;
+  text-decoration: none;
   color: #fffaf0;
-  font-size: 1.2rem;
+  margin-bottom: .35rem;
+}
+
+.site-footer a:hover {
+  text-decoration: underline;
+}
+
+.site-footer .footer-brand {
+  font: bold 2rem Georgia, serif;
+  letter-spacing: -1px;
+  margin-bottom: .6rem;
+}
+
+.site-footer p {
+  margin-bottom: .35rem;
+}
+
+.footer-bottom {
+  border-top: 1px solid #ffffff38;
+  margin-top: 2rem;
+  padding-top: 1.25rem;
+  font-size: .875rem;
+  color: #ccd8ce;
 }
 
 @media (max-width: 767px) {
